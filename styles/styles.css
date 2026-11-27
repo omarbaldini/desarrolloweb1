@@ -78,8 +78,8 @@ nav{
 }
 
 .nav-link:hover{
-    background-color: #79a8dd;
-    color: #19198d;
+    background-color: #31a776;
+    color: #000000;
     border-radius: 10px;
     transition: 1s;
 }
